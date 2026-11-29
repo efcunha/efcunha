@@ -108,8 +108,8 @@ Experiência recente: Segware (DevOps/SRE Specialist, 2022–atual) e Tribunal d
 <h3 align="center">Tem um produto para construir ou uma plataforma para escalar?</h3>
 
 <p align="center">
-  <a href="mailto:efcunha@edsoncunha.eti.br?subject=Projeto%20-%20E%20F%20Cunha%20Soft%20House"><img src="https://img.shields.io/badge/Falar%20sobre%20um%20projeto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Falar sobre um projeto" /></a>
-  <a href="https://www.linkedin.com/in/edson-f-cunha-487602240/"><img src="https://img.shields.io/badge/Conectar%20no%20LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:comercial@efcunha.com?subject=Projeto%20-%20E%20F%20Cunha%20Soft%20House"><img src="https://img.shields.io/badge/Falar%20sobre%20um%20projeto-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Falar sobre um projeto" /></a>
+  <a href="https://www.linkedin.com/company/efcunha-ltda/?viewAsMember=true"><img src="https://img.shields.io/badge/Conectar%20no%20LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
